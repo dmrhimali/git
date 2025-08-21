@@ -149,11 +149,15 @@ git push origin rc/BUG-16789
 Copy the (there is a copy commit button)  from branch to master merge commit (https://git.virginpulse.com/engineering/core/genesis/-/merge_requests/8933/commits : commit: 1984749fd27905a01c620e5301385c01162e5b27)
 
 and simply do following:
+```sh
+git checkout release
 
-`git checkout release`
-`git checkout -b rc/BUG-16789`
-`git cherry-pick <commithash copied from gitlab> `
-`git push origin rc/BUG-16789`
+git checkout -b rc/BUG-16789
+
+git cherry-pick <commithash copied from gitlab> 
+
+git push origin rc/BUG-16789
+```
 
 Now create merge request to merge to release as target branch
 
